@@ -1,0 +1,17 @@
+# Build
+/build
+
+# CMake
+/CMakeFiles
+/CMakeCache.txt
+/cmake_install.cmake
+/Makefile
+
+# Visual Studio Code
+.vscode/
+
+# Misc
+*.o
+*.obj
+*.log
+*.pyc
